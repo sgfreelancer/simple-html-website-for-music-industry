@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Music Studio</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #0f0f0f;
+    color: #fff;
+}
+
+header {
+    background: #111;
+    padding: 15px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    color: #ff4c60;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 20px;
+    text-decoration: none;
+}
+
+.hero {
+    height: 80vh;
+    background: url('https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4') center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 48px;
+    background: rgba(0,0,0,0.6);
+    padding: 20px;
+}
+
+.section {
+    padding: 60px 30px;
+    text-align: center;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.card {
+    background: #1c1c1c;
+    margin: 15px;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+footer {
+    background: #111;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>MusicHub</h1>
+    <nav>
+        <a href="#">Home</a>
+        <a href="#about">About</a>
+        <a href="#artists">Artists</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Feel The Beat. Live The Music.</h2>
+</section>
+
+<section id="about" class="section">
+    <h2>About Us</h2>
+    <p>We are a creative music studio delivering high-quality production, recording, and artist promotion services.</p>
+</section>
+
+<section id="artists" class="section">
+    <h2>Featured Artists</h2>
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1497032205916-ac775f0649ae">
+            <h3>Artist One</h3>
+            <p>Pop / Indie</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1507874457470-272b3c8d8ee2">
+            <h3>Artist Two</h3>
+            <p>Hip Hop</p>
+        </div>
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1506157786151-b8491531f063">
+            <h3>Artist Three</h3>
+            <p>EDM</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact" class="section">
+    <h2>Contact Us</h2>
+    <p>Email: info@musichub.com</p>
+    <p>Phone: +65 98765 43210</p>
+</section>
+
+<footer>
+    <p>© 2026 MusicHub. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
